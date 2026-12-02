@@ -1,0 +1,39 @@
+name: pin-relay
+
+on:
+  push:
+    paths:
+      - 'trigger/**'
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pin-relay
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch Pinnacle guest API
+        env:
+          PIN_KEY: CmX2KcMrXuFmNg6YFbmTxE0y9CIrOi2R
+        run: |
+          python3 relay/fetch_pinnacle.py
+      - name: Commit snapshot
+        run: |
+          git config user.name "pin-relay-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add out
+          if git diff --cached --quiet; then
+            echo "NO_CHANGE"
+          else
+            git commit -m "relay snapshot $(date -u +%FT%TZ)"
+            git push
+          fi
