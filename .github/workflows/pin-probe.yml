@@ -1,0 +1,29 @@
+name: pin-probe
+
+on:
+  push:
+    paths:
+      - 'trigger/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe Pinnacle line-history endpoints
+        env:
+          PIN_KEY: CmX2KcMrXuFmNg6YFbmTxE0y9CIrOi2R
+        run: |
+          python3 relay/probe_line_history.py
+      - name: Commit probe result
+        run: |
+          git config user.name "pin-relay-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add out
+          if git diff --cached --quiet; then echo "NO_CHANGE"; else
+            git commit -m "probe result $(date -u +%FT%TZ)"; git push; fi
