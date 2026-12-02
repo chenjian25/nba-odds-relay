@@ -2,8 +2,10 @@
 # -*- coding: utf-8 -*-
 """
 海外 runner 代抓平博 guest API 公开盘口（NBA leagueId=487）。
-输出 out/pinnacle_raw_latest.json，结构与《免费数据自动获取原理说明》2.3 一致：
-{"_抓取日期":"YYYY-MM-DD","_抓取时间CST":"...","_source_urls":{...},"<matchupId>":{"meta":{...},"markets":[...]}}
+输出 out/pinnacle_raw_latest.json，结构与《免费数据自动获取原理说明》2.3 一致。
+追加 out/pin_history.jsonl（append-only）：每轮一行，记该轮全部场次的
+让球/大小/独赢原始值 + 市场 version，用于"建盘即录"——某场第一次出现的帧
+就是平博真实开盘价（官方 API 不提供 open 字段，只能自建首现档案）。
 仅公开赔率，无个人信息。
 """
 import json
@@ -41,10 +43,36 @@ def get(url, tries=3):
     raise SystemExit("FETCH_FAIL %s %s" % (url, last))
 
 
+def frame(mid, home, away, start, markets):
+    """把一轮的让球/大小/独赢压成可长期存档的一行（原始值不改写）。"""
+    g = {"mid": str(mid), "home": home, "away": away, "start": start}
+    for m in markets:
+        t = m.get("type")
+        prices = m.get("prices") or []
+        d = {p.get("designation"): [p.get("points"), p.get("price")] for p in prices}
+        if t == "spread":
+            g["spread"] = {"home": d.get("home"), "away": d.get("away")}
+        elif t == "total":
+            g["total"] = {"over": d.get("over"), "under": d.get("under")}
+        elif t == "moneyline":
+            g["ml"] = {"home": d.get("home"), "away": d.get("away")}
+        g.setdefault("version", {})[t] = m.get("version")
+    return g
+
+
+def append_history(rec):
+    os.makedirs("out", exist_ok=True)
+    path = "out/pin_history.jsonl"
+    with open(path, "a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False, sort_keys=True) + "\n")
+    print("HISTORY_APPEND %s games=%d" % (rec["t_utc"], len(rec["games"])))
+
+
 def main():
     ups = get(BASE + "/leagues/487/matchups?brandId=0")
     matches = ups if isinstance(ups, list) else ups.get("matchups", [])
     now_cst = datetime.now(ZoneInfo("Asia/Shanghai"))
+    now_utc = datetime.now(ZoneInfo("UTC"))
     out = {
         "_抓取日期": now_cst.strftime("%Y-%m-%d"),
         "_抓取时间CST": now_cst.strftime("%Y-%m-%d %H:%M:%S"),
@@ -56,6 +84,7 @@ def main():
         },
     }
     n = 0
+    frames = []
     for m in matches:
         mid = m.get("id")
         parts = m.get("participants") or []
@@ -78,6 +107,7 @@ def main():
             "meta": {"league": "NBA", "home": home, "away": away, "startTime": start},
             "markets": [{k: x.get(k) for k in KEEP} for x in keep],
         }
+        frames.append(frame(mid, home, away, start, keep))
         n += 1
     if n == 0:
         raise SystemExit("GATE_FAIL n_games=0")
@@ -87,6 +117,12 @@ def main():
     with open("out/relay_status.json", "w", encoding="utf-8") as f:
         json.dump({"ok": True, "n_games": n, "cst": out["_抓取时间CST"]}, f,
                   ensure_ascii=False)
+    append_history({
+        "t_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "t_cst": out["_抓取时间CST"],
+        "n_games": n,
+        "games": frames,
+    })
     print("RELAY_OK n_games=%d cst=%s" % (n, out["_抓取时间CST"]))
 
 
