@@ -1,0 +1,114 @@
+{
+  "probed": [
+    {
+      "name": "control_straight",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/matchups/1641497744/markets/related/straight",
+      "http": 403,
+      "bytes": 151,
+      "head": "{\n  \"detail\": \"Access from United States is prohibited\",\n  \"reason\": \"location\",\n  \"status\": 403,\n  \"title\": \"BAD_LOCATION\",\n  \"type\": \"about:blank\"\n}\n"
+    },
+    {
+      "name": "matchup_line_history",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/matchups/1641497744/line-history",
+      "http": 404,
+      "bytes": 205,
+      "head": "{\n  \"detail\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\n  \"status\": 404,\n  \"title\": \"Not Found\",\n  \"type\": \"about:blank\"\n}\n"
+    },
+    {
+      "name": "matchup_history",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/matchups/1641497744/history",
+      "http": 404,
+      "bytes": 205,
+      "head": "{\n  \"detail\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\n  \"status\": 404,\n  \"title\": \"Not Found\",\n  \"type\": \"about:blank\"\n}\n"
+    },
+    {
+      "name": "matchup_markets_history",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/matchups/1641497744/markets/straight/history",
+      "http": 404,
+      "bytes": 205,
+      "head": "{\n  \"detail\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\n  \"status\": 404,\n  \"title\": \"Not Found\",\n  \"type\": \"about:blank\"\n}\n"
+    },
+    {
+      "name": "market_line_history",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/markets/None/line-history",
+      "http": 404,
+      "bytes": 205,
+      "head": "{\n  \"detail\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\n  \"status\": 404,\n  \"title\": \"Not Found\",\n  \"type\": \"about:blank\"\n}\n"
+    },
+    {
+      "name": "market_history",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/markets/None/history",
+      "http": 404,
+      "bytes": 205,
+      "head": "{\n  \"detail\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\n  \"status\": 404,\n  \"title\": \"Not Found\",\n  \"type\": \"about:blank\"\n}\n"
+    },
+    {
+      "name": "market_line",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/markets/None/line",
+      "http": 404,
+      "bytes": 205,
+      "head": "{\n  \"detail\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\n  \"status\": 404,\n  \"title\": \"Not Found\",\n  \"type\": \"about:blank\"\n}\n"
+    },
+    {
+      "name": "market_related",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/markets/None/related/straight",
+      "http": 404,
+      "bytes": 205,
+      "head": "{\n  \"detail\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\n  \"status\": 404,\n  \"title\": \"Not Found\",\n  \"type\": \"about:blank\"\n}\n"
+    },
+    {
+      "name": "league_markets",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/markets/straight?period=0",
+      "http": 204,
+      "bytes": 0,
+      "head": ""
+    },
+    {
+      "name": "matchups_v02",
+      "url": "https://guest.api.arcadia.pinnacle.com/0.1/../0.2/matchups/1641497744/markets/related/straight",
+      "http": 403,
+      "bytes": 800,
+      "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+    }
+  ],
+  "notes": [],
+  "matchups_http": 200,
+  "n_matchups": 92,
+  "matchup_keys": [
+    "ageLimit",
+    "altTeaser",
+    "featureOrder",
+    "hasAltSpread",
+    "hasAltTotal",
+    "hasBetshare",
+    "hasLive",
+    "hasMarkets",
+    "id",
+    "isBetshareEnabled",
+    "isFeatured",
+    "isHighlighted",
+    "isLive",
+    "isPromoted",
+    "league",
+    "liveMode",
+    "parent",
+    "parentId",
+    "parlayRestriction",
+    "participants",
+    "periods",
+    "rotation",
+    "special",
+    "startTime",
+    "state",
+    "status",
+    "totalMarketCount",
+    "type",
+    "units",
+    "version"
+  ],
+  "straight_http": 403,
+  "n_markets": 0,
+  "market_keys": [],
+  "market_sample": {},
+  "verdict": "NO_PUBLIC_HISTORY_ENDPOINT"
+}
