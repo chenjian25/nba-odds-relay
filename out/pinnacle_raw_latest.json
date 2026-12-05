@@ -1,6 +1,6 @@
 {
   "_抓取日期": "2026-12-05",
-  "_抓取时间CST": "2026-12-05 22:34:23",
+  "_抓取时间CST": "2026-12-05 23:20:49",
   "_说明": "海外 runner 代抓；原始值未改写；仅保留 period=0 非 alternate 的 moneyline/spread/total",
   "_source_urls": {
     "matchups": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups?brandId=0",
@@ -30,16 +30,16 @@
         "prices": [
           {
             "designation": "home",
-            "price": -168
+            "price": -171
           },
           {
             "designation": "away",
-            "price": 151
+            "price": 153
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3828145967
+        "version": 3828169407
       },
       {
         "cutoffAt": "2026-12-06T03:10:00+00:00",
@@ -57,17 +57,17 @@
           {
             "designation": "home",
             "points": -3.5,
-            "price": -113
+            "price": -115
           },
           {
             "designation": "away",
             "points": 3.5,
-            "price": 102
+            "price": 104
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3828145967
+        "version": 3828169407
       },
       {
         "cutoffAt": "2026-12-06T03:10:00+00:00",
@@ -95,7 +95,7 @@
         ],
         "status": "open",
         "type": "total",
-        "version": 3828145967
+        "version": 3828169407
       }
     ]
   },
@@ -122,16 +122,16 @@
         "prices": [
           {
             "designation": "home",
-            "price": 184
+            "price": 179
           },
           {
             "designation": "away",
-            "price": -208
+            "price": -202
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3828144889
+        "version": 3828235901
       },
       {
         "cutoffAt": "2026-12-06T00:40:00+00:00",
@@ -149,17 +149,17 @@
           {
             "designation": "home",
             "points": 5.0,
-            "price": 104
+            "price": 101
           },
           {
             "designation": "away",
             "points": -5.0,
-            "price": -115
+            "price": -111
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3828144889
+        "version": 3828235901
       },
       {
         "cutoffAt": "2026-12-06T00:40:00+00:00",
@@ -187,7 +187,7 @@
         ],
         "status": "open",
         "type": "total",
-        "version": 3828144889
+        "version": 3828235901
       }
     ]
   }
