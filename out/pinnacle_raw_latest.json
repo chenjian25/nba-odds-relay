@@ -1,103 +1,11 @@
 {
   "_抓取日期": "2026-12-05",
-  "_抓取时间CST": "2026-12-05 12:43:16",
+  "_抓取时间CST": "2026-12-05 13:42:51",
   "_说明": "海外 runner 代抓；原始值未改写；仅保留 period=0 非 alternate 的 moneyline/spread/total",
   "_source_urls": {
     "matchups": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups?brandId=0",
     "markets": "https://guest.api.arcadia.pinnacle.com/0.1/matchups/{id}/markets/related/straight",
     "sport": "Basketball sportId=4, NBA leagueId=487"
-  },
-  "1641646454": {
-    "meta": {
-      "league": "NBA",
-      "home": "Dallas Mavericks",
-      "away": "San Antonio Spurs",
-      "startTime": "2026-12-05T02:30:00Z"
-    },
-    "markets": [
-      {
-        "cutoffAt": "2026-12-05T06:46:20.627000+00:00",
-        "isAlternate": false,
-        "key": "s;0;m",
-        "limits": [
-          {
-            "amount": 750,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641646454,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "home",
-            "price": 897
-          },
-          {
-            "designation": "away",
-            "price": -1763
-          }
-        ],
-        "status": "open",
-        "type": "moneyline",
-        "version": 3827528888
-      },
-      {
-        "cutoffAt": "2026-12-05T06:46:20.627000+00:00",
-        "isAlternate": false,
-        "key": "s;0;s;13.5",
-        "limits": [
-          {
-            "amount": 4000,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641646454,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "home",
-            "points": 13.5,
-            "price": -109
-          },
-          {
-            "designation": "away",
-            "points": -13.5,
-            "price": -115
-          }
-        ],
-        "status": "open",
-        "type": "spread",
-        "version": 3827528888
-      },
-      {
-        "cutoffAt": "2026-12-05T06:46:20.627000+00:00",
-        "isAlternate": false,
-        "key": "s;0;ou;230.5",
-        "limits": [
-          {
-            "amount": 2400,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641646454,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "over",
-            "points": 230.5,
-            "price": -116
-          },
-          {
-            "designation": "under",
-            "points": 230.5,
-            "price": -109
-          }
-        ],
-        "status": "open",
-        "type": "total",
-        "version": 3827528888
-      }
-    ]
   },
   "1641291013": {
     "meta": {
@@ -122,16 +30,16 @@
         "prices": [
           {
             "designation": "home",
-            "price": -165
+            "price": -166
           },
           {
             "designation": "away",
-            "price": 142
+            "price": 143
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3827505345
+        "version": 3827552599
       },
       {
         "cutoffAt": "2026-12-06T03:10:00+00:00",
@@ -149,17 +57,17 @@
           {
             "designation": "home",
             "points": -3.5,
-            "price": -109
+            "price": -110
           },
           {
             "designation": "away",
             "points": 3.5,
-            "price": -105
+            "price": -104
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3827505345
+        "version": 3827552599
       },
       {
         "cutoffAt": "2026-12-06T03:10:00+00:00",
@@ -177,17 +85,17 @@
           {
             "designation": "over",
             "points": 224.0,
-            "price": -106
+            "price": -104
           },
           {
             "designation": "under",
             "points": 224.0,
-            "price": -110
+            "price": -112
           }
         ],
         "status": "open",
         "type": "total",
-        "version": 3827505345
+        "version": 3827552599
       }
     ]
   },
