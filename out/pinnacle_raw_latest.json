@@ -1,6 +1,6 @@
 {
   "_抓取日期": "2026-12-06",
-  "_抓取时间CST": "2026-12-06 01:53:04",
+  "_抓取时间CST": "2026-12-06 02:41:17",
   "_说明": "海外 runner 代抓；原始值未改写；仅保留 period=0 非 alternate 的 moneyline/spread/total",
   "_source_urls": {
     "matchups": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups?brandId=0",
@@ -122,16 +122,16 @@
         "prices": [
           {
             "designation": "home",
-            "price": 181
+            "price": 176
           },
           {
             "designation": "away",
-            "price": -204
+            "price": -199
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3828730980
+        "version": 3828931261
       },
       {
         "cutoffAt": "2026-12-06T00:40:00+00:00",
@@ -149,17 +149,17 @@
           {
             "designation": "home",
             "points": 5.5,
-            "price": -103
+            "price": -106
           },
           {
             "designation": "away",
             "points": -5.5,
-            "price": -107
+            "price": -104
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3828730980
+        "version": 3828931261
       },
       {
         "cutoffAt": "2026-12-06T00:40:00+00:00",
@@ -177,17 +177,17 @@
           {
             "designation": "over",
             "points": 207.0,
-            "price": -109
+            "price": -110
           },
           {
             "designation": "under",
             "points": 207.0,
-            "price": -103
+            "price": -102
           }
         ],
         "status": "open",
         "type": "total",
-        "version": 3828730980
+        "version": 3828931261
       }
     ]
   }
