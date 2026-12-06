@@ -1,11 +1,287 @@
 {
   "_抓取日期": "2026-12-06",
-  "_抓取时间CST": "2026-12-06 09:50:25",
+  "_抓取时间CST": "2026-12-06 10:46:12",
   "_说明": "海外 runner 代抓；原始值未改写；仅保留 period=0 非 alternate 的 moneyline/spread/total",
   "_source_urls": {
     "matchups": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups?brandId=0",
     "markets": "https://guest.api.arcadia.pinnacle.com/0.1/matchups/{id}/markets/related/straight",
     "sport": "Basketball sportId=4, NBA leagueId=487"
+  },
+  "1641376930": {
+    "meta": {
+      "league": "NBA",
+      "home": "Houston Rockets",
+      "away": "Phoenix Suns",
+      "startTime": "2026-12-06T20:40:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-06T20:40:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641376930,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": -435
+          },
+          {
+            "designation": "away",
+            "price": 345
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3829399494
+      },
+      {
+        "cutoffAt": "2026-12-06T20:40:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;-9.5",
+        "limits": [
+          {
+            "amount": 3000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641376930,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": -9.5,
+            "price": -108
+          },
+          {
+            "designation": "away",
+            "points": 9.5,
+            "price": -104
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3829399494
+      },
+      {
+        "cutoffAt": "2026-12-06T20:40:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;220.5",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641376930,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 220.5,
+            "price": -107
+          },
+          {
+            "designation": "under",
+            "points": 220.5,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3829399494
+      }
+    ]
+  },
+  "1641408530": {
+    "meta": {
+      "league": "NBA",
+      "home": "Denver Nuggets",
+      "away": "Sacramento Kings",
+      "startTime": "2026-12-07T02:10:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-07T02:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408530,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": -971
+          },
+          {
+            "designation": "away",
+            "price": 660
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3829401550
+      },
+      {
+        "cutoffAt": "2026-12-07T02:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;-14.0",
+        "limits": [
+          {
+            "amount": 3000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408530,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": -14.0,
+            "price": -105
+          },
+          {
+            "designation": "away",
+            "points": 14.0,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3829401550
+      },
+      {
+        "cutoffAt": "2026-12-07T02:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;229.5",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408530,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 229.5,
+            "price": -108
+          },
+          {
+            "designation": "under",
+            "points": 229.5,
+            "price": -106
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3829401550
+      }
+    ]
+  },
+  "1641408506": {
+    "meta": {
+      "league": "NBA",
+      "home": "Cleveland Cavaliers",
+      "away": "Orlando Magic",
+      "startTime": "2026-12-06T23:10:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-06T23:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408506,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": -126
+          },
+          {
+            "designation": "away",
+            "price": 112
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3829399956
+      },
+      {
+        "cutoffAt": "2026-12-06T23:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;-2.0",
+        "limits": [
+          {
+            "amount": 3000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408506,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": -2.0,
+            "price": -107
+          },
+          {
+            "designation": "away",
+            "points": 2.0,
+            "price": -105
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3829399956
+      },
+      {
+        "cutoffAt": "2026-12-06T23:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;221.5",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408506,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 221.5,
+            "price": -107
+          },
+          {
+            "designation": "under",
+            "points": 221.5,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3829399956
+      }
+    ]
   },
   "1641729951": {
     "meta": {
@@ -21,7 +297,7 @@
         "key": "s;0;m",
         "limits": [
           {
-            "amount": 11250,
+            "amount": 375,
             "type": "maxRiskStake"
           }
         ],
@@ -30,24 +306,24 @@
         "prices": [
           {
             "designation": "home",
-            "price": -156
+            "price": 1150
           },
           {
             "designation": "away",
-            "price": 138
+            "price": -2853
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3829382632
+        "version": 3829405273
       },
       {
         "cutoffAt": "2026-12-06T04:43:35.640000+00:00",
         "isAlternate": false,
-        "key": "s;0;s;-3.5",
+        "key": "s;0;s;9.5",
         "limits": [
           {
-            "amount": 15000,
+            "amount": 2000,
             "type": "maxRiskStake"
           }
         ],
@@ -56,26 +332,26 @@
         "prices": [
           {
             "designation": "home",
-            "points": -3.5,
-            "price": -108
+            "points": 9.5,
+            "price": -120
           },
           {
             "designation": "away",
-            "points": 3.5,
-            "price": -104
+            "points": -9.5,
+            "price": -110
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3829382632
+        "version": 3829405273
       },
       {
         "cutoffAt": "2026-12-06T04:43:35.640000+00:00",
         "isAlternate": false,
-        "key": "s;0;ou;211.5",
+        "key": "s;0;ou;224.5",
         "limits": [
           {
-            "amount": 9000,
+            "amount": 1200,
             "type": "maxRiskStake"
           }
         ],
@@ -84,18 +360,294 @@
         "prices": [
           {
             "designation": "over",
-            "points": 211.5,
-            "price": -104
+            "points": 224.5,
+            "price": -108
           },
           {
             "designation": "under",
-            "points": 211.5,
-            "price": -108
+            "points": 224.5,
+            "price": -123
           }
         ],
         "status": "open",
         "type": "total",
-        "version": 3829382632
+        "version": 3829405273
+      }
+    ]
+  },
+  "1641408505": {
+    "meta": {
+      "league": "NBA",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Clippers",
+      "startTime": "2026-12-07T00:10:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-07T00:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408505,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": -301
+          },
+          {
+            "designation": "away",
+            "price": 251
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3829400495
+      },
+      {
+        "cutoffAt": "2026-12-07T00:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;-7.5",
+        "limits": [
+          {
+            "amount": 3000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408505,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": -7.5,
+            "price": -105
+          },
+          {
+            "designation": "away",
+            "points": 7.5,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3829400495
+      },
+      {
+        "cutoffAt": "2026-12-07T00:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;219.0",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408505,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 219.0,
+            "price": -107
+          },
+          {
+            "designation": "under",
+            "points": 219.0,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3829400495
+      }
+    ]
+  },
+  "1641409779": {
+    "meta": {
+      "league": "NBA",
+      "home": "New York Knicks",
+      "away": "Washington Wizards",
+      "startTime": "2026-12-06T23:10:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-06T23:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641409779,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": -595
+          },
+          {
+            "designation": "away",
+            "price": 448
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3829401348
+      },
+      {
+        "cutoffAt": "2026-12-06T23:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;-11.5",
+        "limits": [
+          {
+            "amount": 3000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641409779,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": -11.5,
+            "price": -108
+          },
+          {
+            "designation": "away",
+            "points": 11.5,
+            "price": -104
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3829401348
+      },
+      {
+        "cutoffAt": "2026-12-06T23:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;217.0",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641409779,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 217.0,
+            "price": -117
+          },
+          {
+            "designation": "under",
+            "points": 217.0,
+            "price": 102
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3829401348
+      }
+    ]
+  },
+  "1641409781": {
+    "meta": {
+      "league": "NBA",
+      "home": "Oklahoma City Thunder",
+      "away": "Los Angeles Lakers",
+      "startTime": "2026-12-07T00:10:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-07T00:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641409781,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": 122
+          },
+          {
+            "designation": "away",
+            "price": -138
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3829400795
+      },
+      {
+        "cutoffAt": "2026-12-07T00:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;2.5",
+        "limits": [
+          {
+            "amount": 3000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641409781,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": 2.5,
+            "price": -105
+          },
+          {
+            "designation": "away",
+            "points": -2.5,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3829400795
+      },
+      {
+        "cutoffAt": "2026-12-07T00:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;224.5",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641409781,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 224.5,
+            "price": -107
+          },
+          {
+            "designation": "under",
+            "points": 224.5,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3829400795
       }
     ]
   },
@@ -122,16 +674,16 @@
         "prices": [
           {
             "designation": "home",
-            "price": -160
+            "price": -157
           },
           {
             "designation": "away",
-            "price": 147
+            "price": 144
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3829361557
+        "version": 3829401242
       },
       {
         "cutoffAt": "2026-12-06T03:10:00+00:00",
@@ -154,12 +706,12 @@
           {
             "designation": "away",
             "points": 4.0,
-            "price": -108
+            "price": -109
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3829361557
+        "version": 3829401242
       },
       {
         "cutoffAt": "2026-12-06T03:10:00+00:00",
@@ -177,17 +729,109 @@
           {
             "designation": "over",
             "points": 223.0,
-            "price": -104
+            "price": 103
           },
           {
             "designation": "under",
             "points": 223.0,
-            "price": -108
+            "price": -116
           }
         ],
         "status": "open",
         "type": "total",
-        "version": 3829361557
+        "version": 3829401242
+      }
+    ]
+  },
+  "1641408507": {
+    "meta": {
+      "league": "NBA",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "startTime": "2026-12-06T22:10:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-06T22:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408507,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": -149
+          },
+          {
+            "designation": "away",
+            "price": 132
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3829400073
+      },
+      {
+        "cutoffAt": "2026-12-06T22:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;-3.0",
+        "limits": [
+          {
+            "amount": 3000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408507,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": -3.0,
+            "price": -107
+          },
+          {
+            "designation": "away",
+            "points": 3.0,
+            "price": -105
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3829400073
+      },
+      {
+        "cutoffAt": "2026-12-06T22:10:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;229.5",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641408507,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 229.5,
+            "price": -107
+          },
+          {
+            "designation": "under",
+            "points": 229.5,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3829400073
       }
     ]
   }
