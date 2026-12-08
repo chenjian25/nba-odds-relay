@@ -1,6 +1,6 @@
 {
   "_抓取日期": "2026-12-09",
-  "_抓取时间CST": "2026-12-09 01:29:40",
+  "_抓取时间CST": "2026-12-09 02:20:52",
   "_说明": "海外 runner 代抓；原始值未改写；仅保留 period=0 非 alternate 的 moneyline/spread/total",
   "_source_urls": {
     "matchups": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups?brandId=0",
@@ -30,21 +30,21 @@
         "prices": [
           {
             "designation": "home",
-            "price": 284
+            "price": 319
           },
           {
             "designation": "away",
-            "price": -334
+            "price": -381
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3832075213
+        "version": 3832151829
       },
       {
         "cutoffAt": "2026-12-09T02:40:00+00:00",
         "isAlternate": false,
-        "key": "s;0;s;8.5",
+        "key": "s;0;s;9.5",
         "limits": [
           {
             "amount": 5000,
@@ -56,23 +56,23 @@
         "prices": [
           {
             "designation": "home",
-            "points": 8.5,
+            "points": 9.5,
             "price": -103
           },
           {
             "designation": "away",
-            "points": -8.5,
+            "points": -9.5,
             "price": -107
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3832075213
+        "version": 3832151829
       },
       {
         "cutoffAt": "2026-12-09T02:40:00+00:00",
         "isAlternate": false,
-        "key": "s;0;ou;218.5",
+        "key": "s;0;ou;217.0",
         "limits": [
           {
             "amount": 2000,
@@ -84,18 +84,18 @@
         "prices": [
           {
             "designation": "over",
-            "points": 218.5,
-            "price": -112
+            "points": 217.0,
+            "price": -108
           },
           {
             "designation": "under",
-            "points": 218.5,
-            "price": 100
+            "points": 217.0,
+            "price": -104
           }
         ],
         "status": "open",
         "type": "total",
-        "version": 3832075213
+        "version": 3832151829
       }
     ]
   },
@@ -122,16 +122,16 @@
         "prices": [
           {
             "designation": "home",
-            "price": 167
+            "price": 168
           },
           {
             "designation": "away",
-            "price": -187
+            "price": -188
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3832064120
+        "version": 3832095792
       },
       {
         "cutoffAt": "2026-12-09T00:10:00+00:00",
@@ -154,12 +154,12 @@
           {
             "designation": "away",
             "points": -5.0,
-            "price": -109
+            "price": -110
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3832064120
+        "version": 3832095792
       },
       {
         "cutoffAt": "2026-12-09T00:10:00+00:00",
@@ -177,17 +177,17 @@
           {
             "designation": "over",
             "points": 218.0,
-            "price": -109
+            "price": -103
           },
           {
             "designation": "under",
             "points": 218.0,
-            "price": -104
+            "price": -109
           }
         ],
         "status": "open",
         "type": "total",
-        "version": 3832064120
+        "version": 3832095792
       }
     ]
   }
