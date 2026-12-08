@@ -1,103 +1,11 @@
 {
   "_抓取日期": "2026-12-08",
-  "_抓取时间CST": "2026-12-08 17:47:43",
+  "_抓取时间CST": "2026-12-08 18:43:11",
   "_说明": "海外 runner 代抓；原始值未改写；仅保留 period=0 非 alternate 的 moneyline/spread/total",
   "_source_urls": {
     "matchups": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups?brandId=0",
     "markets": "https://guest.api.arcadia.pinnacle.com/0.1/matchups/{id}/markets/related/straight",
     "sport": "Basketball sportId=4, NBA leagueId=487"
-  },
-  "1641805437": {
-    "meta": {
-      "league": "NBA",
-      "home": "Memphis Grizzlies",
-      "away": "San Antonio Spurs",
-      "startTime": "2026-12-09T02:40:00Z"
-    },
-    "markets": [
-      {
-        "cutoffAt": "2026-12-09T02:40:00+00:00",
-        "isAlternate": false,
-        "key": "s;0;m",
-        "limits": [
-          {
-            "amount": 3000,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641805437,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "home",
-            "price": 273
-          },
-          {
-            "designation": "away",
-            "price": -331
-          }
-        ],
-        "status": "open",
-        "type": "moneyline",
-        "version": 3831778950
-      },
-      {
-        "cutoffAt": "2026-12-09T02:40:00+00:00",
-        "isAlternate": false,
-        "key": "s;0;s;8.5",
-        "limits": [
-          {
-            "amount": 5000,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641805437,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "home",
-            "points": 8.5,
-            "price": -111
-          },
-          {
-            "designation": "away",
-            "points": -8.5,
-            "price": -102
-          }
-        ],
-        "status": "open",
-        "type": "spread",
-        "version": 3831778950
-      },
-      {
-        "cutoffAt": "2026-12-09T02:40:00+00:00",
-        "isAlternate": false,
-        "key": "s;0;ou;219.5",
-        "limits": [
-          {
-            "amount": 2000,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641805437,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "over",
-            "points": 219.5,
-            "price": -103
-          },
-          {
-            "designation": "under",
-            "points": 219.5,
-            "price": -111
-          }
-        ],
-        "status": "open",
-        "type": "total",
-        "version": 3831778950
-      }
-    ]
   },
   "1641804922": {
     "meta": {
@@ -188,6 +96,98 @@
         "status": "open",
         "type": "total",
         "version": 3831772007
+      }
+    ]
+  },
+  "1641805437": {
+    "meta": {
+      "league": "NBA",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "startTime": "2026-12-09T02:40:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-09T02:40:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 3000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641805437,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": 276
+          },
+          {
+            "designation": "away",
+            "price": -335
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3831783070
+      },
+      {
+        "cutoffAt": "2026-12-09T02:40:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;8.5",
+        "limits": [
+          {
+            "amount": 5000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641805437,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": 8.5,
+            "price": -109
+          },
+          {
+            "designation": "away",
+            "points": -8.5,
+            "price": -103
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3831783070
+      },
+      {
+        "cutoffAt": "2026-12-09T02:40:00+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;219.5",
+        "limits": [
+          {
+            "amount": 2000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641805437,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 219.5,
+            "price": -102
+          },
+          {
+            "designation": "under",
+            "points": 219.5,
+            "price": -112
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3831783070
       }
     ]
   }
