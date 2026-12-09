@@ -1,103 +1,11 @@
 {
   "_抓取日期": "2026-12-09",
-  "_抓取时间CST": "2026-12-09 08:27:02",
+  "_抓取时间CST": "2026-12-09 09:52:43",
   "_说明": "海外 runner 代抓；原始值未改写；仅保留 period=0 非 alternate 的 moneyline/spread/total",
   "_source_urls": {
     "matchups": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups?brandId=0",
     "markets": "https://guest.api.arcadia.pinnacle.com/0.1/matchups/{id}/markets/related/straight",
     "sport": "Basketball sportId=4, NBA leagueId=487"
-  },
-  "1641886727": {
-    "meta": {
-      "league": "NBA",
-      "home": "Atlanta Hawks",
-      "away": "Boston Celtics",
-      "startTime": "2026-12-09T00:10:00Z"
-    },
-    "markets": [
-      {
-        "cutoffAt": "2026-12-09T04:12:51.013000+00:00",
-        "isAlternate": false,
-        "key": "s;0;m",
-        "limits": [
-          {
-            "amount": 3000,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641886727,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "home",
-            "price": 140
-          },
-          {
-            "designation": "away",
-            "price": -179
-          }
-        ],
-        "status": "open",
-        "type": "moneyline",
-        "version": 3832458637
-      },
-      {
-        "cutoffAt": "2026-12-09T04:12:51.013000+00:00",
-        "isAlternate": false,
-        "key": "s;0;s;4.5",
-        "limits": [
-          {
-            "amount": 4000,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641886727,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "home",
-            "points": 4.5,
-            "price": -115
-          },
-          {
-            "designation": "away",
-            "points": -4.5,
-            "price": -109
-          }
-        ],
-        "status": "open",
-        "type": "spread",
-        "version": 3832458637
-      },
-      {
-        "cutoffAt": "2026-12-09T04:12:51.013000+00:00",
-        "isAlternate": false,
-        "key": "s;0;ou;218.5",
-        "limits": [
-          {
-            "amount": 2400,
-            "type": "maxRiskStake"
-          }
-        ],
-        "matchupId": 1641886727,
-        "period": 0,
-        "prices": [
-          {
-            "designation": "over",
-            "points": 218.5,
-            "price": -110
-          },
-          {
-            "designation": "under",
-            "points": 218.5,
-            "price": -115
-          }
-        ],
-        "status": "open",
-        "type": "total",
-        "version": 3832458637
-      }
-    ]
   },
   "1641805437": {
     "meta": {
@@ -122,16 +30,16 @@
         "prices": [
           {
             "designation": "home",
-            "price": 307
+            "price": 321
           },
           {
             "designation": "away",
-            "price": -364
+            "price": -384
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3832454736
+        "version": 3832498609
       },
       {
         "cutoffAt": "2026-12-09T02:40:00+00:00",
@@ -149,22 +57,22 @@
           {
             "designation": "home",
             "points": 9.5,
-            "price": -106
+            "price": -105
           },
           {
             "designation": "away",
             "points": -9.5,
-            "price": -104
+            "price": -105
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3832454736
+        "version": 3832498609
       },
       {
         "cutoffAt": "2026-12-09T02:40:00+00:00",
         "isAlternate": false,
-        "key": "s;0;ou;217.0",
+        "key": "s;0;ou;217.5",
         "limits": [
           {
             "amount": 2000,
@@ -176,18 +84,110 @@
         "prices": [
           {
             "designation": "over",
-            "points": 217.0,
-            "price": -107
+            "points": 217.5,
+            "price": -103
           },
           {
             "designation": "under",
-            "points": 217.0,
-            "price": -105
+            "points": 217.5,
+            "price": -109
           }
         ],
         "status": "open",
         "type": "total",
-        "version": 3832454736
+        "version": 3832498609
+      }
+    ]
+  },
+  "1641886727": {
+    "meta": {
+      "league": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "startTime": "2026-12-09T00:10:00Z"
+    },
+    "markets": [
+      {
+        "cutoffAt": "2026-12-09T04:12:51.013000+00:00",
+        "isAlternate": false,
+        "key": "s;0;m",
+        "limits": [
+          {
+            "amount": 3750,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641886727,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "price": 487
+          },
+          {
+            "designation": "away",
+            "price": -637
+          }
+        ],
+        "status": "open",
+        "type": "moneyline",
+        "version": 3832494643
+      },
+      {
+        "cutoffAt": "2026-12-09T04:12:51.013000+00:00",
+        "isAlternate": false,
+        "key": "s;0;s;10.5",
+        "limits": [
+          {
+            "amount": 10000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641886727,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "home",
+            "points": 10.5,
+            "price": -109
+          },
+          {
+            "designation": "away",
+            "points": -10.5,
+            "price": -107
+          }
+        ],
+        "status": "open",
+        "type": "spread",
+        "version": 3832494643
+      },
+      {
+        "cutoffAt": "2026-12-09T04:12:51.013000+00:00",
+        "isAlternate": false,
+        "key": "s;0;ou;223.5",
+        "limits": [
+          {
+            "amount": 6000,
+            "type": "maxRiskStake"
+          }
+        ],
+        "matchupId": 1641886727,
+        "period": 0,
+        "prices": [
+          {
+            "designation": "over",
+            "points": 223.5,
+            "price": -110
+          },
+          {
+            "designation": "under",
+            "points": 223.5,
+            "price": -106
+          }
+        ],
+        "status": "open",
+        "type": "total",
+        "version": 3832494643
       }
     ]
   }
