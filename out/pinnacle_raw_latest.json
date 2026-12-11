@@ -1,6 +1,6 @@
 {
   "_抓取日期": "2026-12-12",
-  "_抓取时间CST": "2026-12-12 02:04:50",
+  "_抓取时间CST": "2026-12-12 03:25:28",
   "_说明": "海外 runner 代抓；原始值未改写；仅保留 period=0 非 alternate 的 moneyline/spread/total",
   "_source_urls": {
     "matchups": "https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups?brandId=0",
@@ -21,7 +21,7 @@
         "key": "s;0;m",
         "limits": [
           {
-            "amount": 5000,
+            "amount": 20000,
             "type": "maxRiskStake"
           }
         ],
@@ -30,16 +30,16 @@
         "prices": [
           {
             "designation": "home",
-            "price": 115
+            "price": 117
           },
           {
             "designation": "away",
-            "price": -127
+            "price": -130
           }
         ],
         "status": "open",
         "type": "moneyline",
-        "version": 3834753337
+        "version": 3834832553
       },
       {
         "cutoffAt": "2026-12-12T01:10:00+00:00",
@@ -47,7 +47,7 @@
         "key": "s;0;s;2.0",
         "limits": [
           {
-            "amount": 10000,
+            "amount": 20000,
             "type": "maxRiskStake"
           }
         ],
@@ -57,25 +57,25 @@
           {
             "designation": "home",
             "points": 2.0,
-            "price": -102
+            "price": -100
           },
           {
             "designation": "away",
             "points": -2.0,
-            "price": -108
+            "price": -110
           }
         ],
         "status": "open",
         "type": "spread",
-        "version": 3834753337
+        "version": 3834832553
       },
       {
         "cutoffAt": "2026-12-12T01:10:00+00:00",
         "isAlternate": false,
-        "key": "s;0;ou;214.5",
+        "key": "s;0;ou;213.5",
         "limits": [
           {
-            "amount": 3000,
+            "amount": 7500,
             "type": "maxRiskStake"
           }
         ],
@@ -84,18 +84,18 @@
         "prices": [
           {
             "designation": "over",
-            "points": 214.5,
-            "price": 101
+            "points": 213.5,
+            "price": -104
           },
           {
             "designation": "under",
-            "points": 214.5,
-            "price": -113
+            "points": 213.5,
+            "price": -108
           }
         ],
         "status": "open",
         "type": "total",
-        "version": 3834753337
+        "version": 3834832553
       }
     ]
   }
